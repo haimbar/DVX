@@ -1,0 +1,27 @@
+Package: DVX
+Type: Package
+Title: Differential Variation and eXpression Analysis
+Version: 0.1.0
+Authors@R: person("Haim", "Bar", email = "haim.bar@uconn.edu", role = c("aut", "cre"))
+Description: Tools for differential variation and differential expression
+    analysis of Biobase ExpressionSet objects, using a mixture-model
+    (L2N/N3) approach or limma. Provides an interactive text-based
+    menu-driven command-line interface, DVXMenu(), so the full analysis
+    pipeline (load data, explore, filter/transform, fit models, view
+    results, save a report) can be run without writing R code.
+License: GPL-2
+Encoding: UTF-8
+biocViews:
+Additional_repositories: https://bioconductor.org/packages/release/bioc
+Imports:
+    Biobase,
+    limma,
+    qvalue,
+    crayon,
+    tcltk,
+    stats,
+    graphics,
+    grDevices,
+    utils,
+    tools
+Config/roxygen2/version: 8.0.0
